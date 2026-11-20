@@ -25,7 +25,6 @@ gnome-shell-extension-apps-menu \
 gnome-shell-extension-launch-new-instance \
 gnome-shell-extension-places-menu \
 gnome-shell-extension-window-list \
-gnome-system-monitor \
 htop \
 gnome-tour
 
